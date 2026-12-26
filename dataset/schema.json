@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BhashaBridge AI Utterance Annotation",
+  "type": "object",
+  "required": [
+    "utterance_id",
+    "audio_path",
+    "speaker_id",
+    "split",
+    "noise_condition",
+    "reference_transcript",
+    "intent_label",
+    "entities_json"
+  ],
+  "properties": {
+    "utterance_id": { "type": "string" },
+    "audio_path": { "type": "string" },
+    "speaker_id": { "type": "string" },
+    "split": { "type": "string", "enum": ["dev", "test"] },
+    "noise_condition": {
+      "type": "string",
+      "enum": ["clean", "indoor_fan_tv", "outdoor_traffic", "cafe_chatter", "other"]
+    },
+    "duration_sec": { "type": "number", "minimum": 0.5 },
+    "reference_transcript": { "type": "string" },
+    "script_type": { "type": "string", "enum": ["roman", "telugu", "mixed"] },
+    "intent_label": {
+      "type": "string",
+      "enum": [
+        "BOOK_APPOINTMENT",
+        "CHECK_ORDER_STATUS",
+        "REGISTER_COMPLAINT",
+        "UNKNOWN"
+      ]
+    },
+    "entities_json": { "type": "string" },
+    "notes": { "type": "string" }
+  }
+}

@@ -1,0 +1,4 @@
+utterance_id,audio_path,speaker_id,split,noise_condition,duration_sec,reference_transcript,script_type,intent_label,entities_json,notes
+EXAMPLE_001,audio/spk01_clean_001.wav,spk01,dev,clean,3.8,Naaku tomorrow 10 AM ki appointment book cheyyali,roman,BOOK_APPOINTMENT,"{""date"": ""tomorrow"", ""time"": ""10:00 AM""}",EXAMPLE_ONLY_REPLACE_WITH_REAL_RECORDING
+EXAMPLE_002,audio/spk02_traffic_001.wav,spk02,test,outdoor_traffic,3.2,My order ORD-1001 status enti,roman,CHECK_ORDER_STATUS,"{""order_id"": ""ORD-1001""}",EXAMPLE_ONLY_REPLACE_WITH_REAL_RECORDING
+EXAMPLE_003,audio/spk03_fan_001.wav,spk03,test,indoor_fan_tv,4.6,Complaint register cheyyandi order ORD-1005 delivery chala late ayindi,roman,REGISTER_COMPLAINT,"{""order_id"": ""ORD-1005"", ""complaint_description"": ""delivery chala late ayindi""}",EXAMPLE_ONLY_REPLACE_WITH_REAL_RECORDING
